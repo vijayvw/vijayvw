@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=190&section=header&text=Vijay%20VW&fontSize=56&fontColor=58A6FF&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Cloud%20Engineer%20%7C%20Cloud%20Security%20Enthusiast&descAlignY=58&descSize=17&descColor=7DD3FC&animation=fadeIn" width="100%"/>
-
 <img src="./assets/profile-cover.svg" width="100%"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=520&lines=AWS+%7C+Cloud+Infrastructure;Kubernetes+%7C+Terraform;DevOps+%7C+CI%2FCD+Automation;Linux+%7C+Infrastructure;Cloud+Security+%7C+DevSecOps" alt="Typing SVG" />
 
 </div>
 
