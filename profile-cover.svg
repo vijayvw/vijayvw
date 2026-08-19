@@ -1,0 +1,62 @@
+<svg width="100%" height="120" viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .line { stroke: #30363D; stroke-width: 1; }
+      .flow { stroke: #58A6FF; stroke-width: 1.4; stroke-dasharray: 6 10; opacity: 0.85; }
+      .flow2 { stroke: #7DD3FC; stroke-width: 1.2; stroke-dasharray: 4 12; opacity: 0.7; }
+      .flow3 { stroke: #8B5CF6; stroke-width: 1.2; stroke-dasharray: 5 14; opacity: 0.6; }
+      .node { fill: #58A6FF; }
+      .node-sec { fill: #39D353; }
+      .node-alt { fill: #8B5CF6; }
+      .prompt { font-family: 'Courier New', monospace; font-size: 13px; fill: #7DD3FC; opacity: 0.85; }
+      @keyframes dash { to { stroke-dashoffset: -200; } }
+      .flow, .flow2, .flow3 { animation: dash 6s linear infinite; }
+      @keyframes pulse { 0%,100% { opacity: 0.35; } 50% { opacity: 0.9; } }
+      .node, .node-sec, .node-alt { animation: pulse 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="120" fill="url(#bg)"/>
+
+  <!-- circuit / network topology -->
+  <g>
+    <line class="line" x1="40" y1="60" x2="220" y2="30"/>
+    <line class="line" x1="220" y1="30" x2="400" y2="70"/>
+    <line class="line" x1="400" y1="70" x2="590" y2="25"/>
+    <line class="line" x1="590" y1="25" x2="760" y2="65"/>
+    <line class="line" x1="760" y1="65" x2="940" y2="30"/>
+    <line class="line" x1="940" y1="30" x2="1160" y2="60"/>
+    <line class="line" x1="220" y1="30" x2="220" y2="95"/>
+    <line class="line" x1="590" y1="25" x2="590" y2="95"/>
+    <line class="line" x1="940" y1="30" x2="940" y2="95"/>
+
+    <line class="flow" x1="40" y1="60" x2="220" y2="30"/>
+    <line class="flow2" x1="400" y1="70" x2="590" y2="25"/>
+    <line class="flow3" x1="760" y1="65" x2="940" y2="30"/>
+    <line class="flow" x1="940" y1="30" x2="1160" y2="60"/>
+
+    <circle class="node" cx="40" cy="60" r="4"/>
+    <circle class="node-alt" cx="220" cy="30" r="4"/>
+    <circle class="node" cx="400" cy="70" r="4"/>
+    <circle class="node-sec" cx="590" cy="25" r="5"/>
+    <circle class="node" cx="760" cy="65" r="4"/>
+    <circle class="node-alt" cx="940" cy="30" r="4"/>
+    <circle class="node" cx="1160" cy="60" r="4"/>
+    <circle class="node-sec" cx="220" cy="95" r="3"/>
+    <circle class="node" cx="590" cy="95" r="3"/>
+    <circle class="node-sec" cx="940" cy="95" r="3"/>
+
+    <circle cx="590" cy="25" r="14" fill="url(#nodeGlow)"/>
+  </g>
+
+  <text x="30" y="112" class="prompt">$ terraform apply --secure --cloud=aws</text>
+</svg>
