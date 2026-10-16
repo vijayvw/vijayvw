@@ -1,264 +1,287 @@
-<!-- ==================== HEADER ==================== -->
-
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=60&lines=%24+whoami;Vijay+Waghmare;DevOps+%7C+Cloud+%7C+Security" alt="Typing SVG" />
-  </a>
+<h1 style="text-align: center;">
+  <a href="https://git.io/typing-svg" target="_blank">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=35&duration=3000&pause=500&width=650&height=60&lines=%24+whoami;Vijay+vw" alt="Title GitHub Readme" />
+</a>
 </h1>
-
-<p align="center">
-  <strong>DevOps Engineer | Cloud Engineer | Cloud Security & DevSecOps</strong>
+<p align="center" style="margin-top: 0;">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=1000&lines=DevOps+Engineer+%E2%80%A2+Cloud+%26+Infrastructure+%E2%80%A2+Cloud+Security+Enthusiast;Building+reliable+and+observable+systems;Open+Source+Contributor" alt="Typing subtitle" />
 </p>
 
 <p align="center">
-  Building automated infrastructure, deploying cloud-native applications, and exploring secure engineering practices.
+  <a href="https://www.vijayvw.in" target="_blank"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139" alt="Portfolio" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/vijay-vw-417623197/" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/vijayvw" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://medium.com/@vijayvw" target="_blank"><img src="https://img.shields.io/badge/Medium-black?logo=medium&logoColor=white" alt="Medium" /></a>&nbsp;&nbsp;
+  <a href="https://www.reddit.com/user/vijay_vw/" target="_blank"><img src="https://img.shields.io/badge/Reddit-FF4500?logo=reddit&logoColor=white" alt="Reddit" /></a>&nbsp;&nbsp;
+  <a href="https://x.com/vijayvw7" target="_blank"><img src="https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white" alt="X" /></a>&nbsp;&nbsp;                                                                     
+  <a href="mailto:vijayvw23@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;  
 </p>
 
-<p align="center">
-  <a href="https://www.vijayvw.in">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vijay-vw-417623197/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/vijayvw">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:vijayvw23@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
 
-<p align="center">
-  <a href="https://medium.com/@vijayvw">
-    <img src="https://img.shields.io/badge/Medium-Read_My_Articles-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/>
-  </a>
-  <a href="https://www.reddit.com/user/vijay_vw/">
-    <img src="https://img.shields.io/badge/Reddit-Connect-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit"/>
-  </a>
-  <a href="https://x.com/vijayvw7">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white" alt="X"/>
-  </a>
-</p>
 
----
+<hr />
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Vijay Waghmare**, a BCA graduate focused on **DevOps, Cloud Computing, and Cloud Security**.
 
-I enjoy building practical infrastructure solutions, automating deployment workflows, managing containerized applications, and exploring ways to make cloud environments more reliable and secure.
 
-My technical foundation includes Linux administration, AWS, Docker, Kubernetes, Terraform, CI/CD, and cybersecurity. I approach infrastructure with an automation-first mindset, emphasizing reproducibility, observability, maintainability, and security.
+Hello, I'm Vijay vw, and I transform ideas into scalable, secure, and reliable infrastructure.
+I engineer secure infrastructure, automate complex systems, and build cloud-native platforms that are designed for resilience from day one. My work sits at the intersection of DevOps, Cloud Engineering, Cybersecurity, and Infrastructure Automation, where reliability is treated as a security feature rather than an afterthought.
 
-My journey began with Linux system administration and gradually expanded into containerization, cloud infrastructure, orchestration, Infrastructure as Code, and security tooling.
+Instead of simply deploying applications, I focus on building production-ready ecosystems. Every server, container, pipeline, and Kubernetes cluster should be reproducible, observable, and resilient against failure. I believe modern infrastructure should be version-controlled, automatically provisioned, continuously validated, and secure by default.
 
-### 🎯 Areas of Focus
 
-- ☁️ **Cloud Engineering:** AWS infrastructure, cloud services, networking, IAM, and serverless architectures.
-- ⚙️ **DevOps & Automation:** CI/CD pipelines, GitHub Actions, infrastructure automation, and deployment workflows.
-- ☸️ **Container Orchestration:** Docker, Kubernetes, Helm, and container management.
-- 🏗️ **Infrastructure as Code:** Terraform-based infrastructure provisioning and configuration.
-- 🔐 **Cloud Security & DevSecOps:** IAM security, container hardening, vulnerability scanning, and secure delivery practices.
-- 📊 **Monitoring & Observability:** Prometheus, Grafana, and infrastructure monitoring.
-- 🐧 **Linux Administration:** System administration, shell scripting, networking, and troubleshooting.
+My engineering journey began with Linux system administration, where understanding operating systems and networking became the foundation for everything that followed. That curiosity gradually expanded into container technologies, Kubernetes orchestration, Infrastructure as Code, CI/CD automation, cloud architecture, and offensive security practices.
 
-### 🚀 My Career Goal
 
-My long-term goal is to become a **Cloud Security Engineer**, combining cloud infrastructure, DevOps automation, and cybersecurity to help build secure, scalable, and resilient systems.
+Alongside AWS and DevOps, I continuously expand my expertise in Azure, GCP, cloud security, infrastructure automation, and modern engineering practices to build secure, resilient, and production-ready systems.
 
-I believe that good infrastructure should be automated, observable, reproducible, and secure by design.
+
+Today I work extensively with AWS, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Linux, and modern cloud-native tooling while continuously expanding my expertise in cloud security, container hardening, vulnerability assessment, identity management, and secure software delivery.
+
+
+Beyond building systems, I enjoy understanding how they fail. I actively explore penetration testing methodologies, Capture The Flag challenges, infrastructure hardening, and attack simulations because designing secure platforms begins with understanding how they can be compromised.
+
+
+For me, infrastructure is more than servers and deployments — it's an engineering discipline that combines automation, scalability, performance, observability, and security into one cohesive system. My long-term mission is to become a Cloud Security Engineer capable of designing highly available, globally distributed, self-healing infrastructure that remains secure throughout its entire lifecycle.
+
+## 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,go,bash" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,django,flask,express" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,githubactions,terraform" />
+  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,redis" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+  <img src="https://skillicons.dev/icons?i=prometheus,git,github,vscode,postman" />
+</div>
+
+<br />
+
+<hr />
+
+
+## Tech Stack
+
+<table>
+	<tr>
+		<th align="left">Category</th>
+		<th align="left">Technologies</th>
+	</tr>
+	<tr>
+		<td><b>☁️ Cloud</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS"/>
+			<!-- <img src="https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white" alt="GCP"/> -->
+		</td>
+	</tr>
+	<tr>
+		<td><b>📦 Containerization</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+			<img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+			<img src="https://img.shields.io/badge/-Docker_Swarm-2593FF?style=flat-square&logo=docker&logoColor=white" alt="Docker Swarm"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>🔁 CI/CD</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions"/>
+			<img src="https://img.shields.io/badge/GitLab-CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD"/>
+			<img src="https://img.shields.io/badge/-Jenkins-F24D27?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
+			<!-- <img src="https://img.shields.io/badge/-Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket"/>
+			<img src="https://img.shields.io/badge/-CircleCI-343434?style=flat-square&logo=circleci&logoColor=white" alt="CircleCI"/> -->
+		</td>
+	</tr>
+	<tr>
+		<td><b>🔧 DevOps Tools</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+			<img src="https://img.shields.io/badge/-Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>📊 Observability</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+			<img src="https://img.shields.io/badge/-Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+			<!-- <img src="https://img.shields.io/badge/-Loki-1F2328?style=flat-square" alt="Loki"/> -->
+			<!-- <img src="https://img.shields.io/badge/-Splunk-191919?style=flat-square" alt="Splunk"/> -->
+			<img src="https://img.shields.io/badge/-New_Relic-008CE6?style=flat-square&logo=new-relic&logoColor=white" alt="New Relic"/>
+			<!-- <img src="https://img.shields.io/badge/-ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white" alt="ELK"/> -->
+		</td>
+	</tr>
+	<tr>
+		<td><b>🔒 Security</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-SonarQube-4E9F3D?style=flat-square&logo=sonarcloud&logoColor=white" alt="SonarQube"/>
+			<img src="https://img.shields.io/badge/-Snyk-0E1111?style=flat-square&logo=snyk&logoColor=white" alt="Snyk"/>
+			<!-- <img src="https://img.shields.io/badge/-Nessus-CC0000?style=flat-square" alt="Nessus"/>
+			<img src="https://img.shields.io/badge/-BurpSuite-DB6D28?style=flat-square" alt="BurpSuite"/> -->
+			<img src="https://img.shields.io/badge/-Nmap-CE1F1F?style=flat-square" alt="Nmap"/>
+			<!-- <img src="https://img.shields.io/badge/-Metasploit-0F1C2E?style=flat-square" alt="Metasploit"/> -->
+		</td>
+	</tr>
+	<tr>
+		<td><b>🌐 Web & Infra</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-Linux-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux"/>
+			<img src="https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/>
+			<img src="https://img.shields.io/badge/-Apache-F56A00?style=flat-square&logo=apache&logoColor=white" alt="Apache"/>
+			<img src="https://img.shields.io/badge/-IIS-0078D6?style=flat-square&logo=microsoft-iis&logoColor=white" alt="IIS"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>💻 Languages</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash"/>
+			<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+			<!-- <img src="https://img.shields.io/badge/-C-00599C?style=flat-square" alt="C"/>
+			<img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/> -->
+		</td>
+	</tr>
+	<tr>
+		<td><b>🗄️ Databases</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+			<img src="https://img.shields.io/badge/-MS--SQL-007396?style=flat-square&logo=microsoft-sql-server&logoColor=white" alt="MS-SQL"/>
+		</td>
+	</tr>
+</table>
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./images/github-snake.svg" />
+  <img alt="github-snake" src="./assets/github-snake.svg" style="width: 100%;" />
+</picture>
+
+
+<!-- Cloud Fundamentals Certifications -->
+<h2 align="center">🎓 My Certifications</h2>
+
+<div align="center">
+  <table style="width:100%; table-layout:fixed;">
+    <colgroup>
+      <col style="width:16.66%">
+      <col style="width:16.66%">
+      <col style="width:16.66%">
+      <col style="width:16.66%">
+      <col style="width:16.66%">
+      <col style="width:16.66%">
+    </colgroup>
+    <tr>
+      <!-- Icon Row -->
+      <td align="center">
+        <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">
+          <img src="./badges/rhcsa.png" alt="AWS Cloud Practitioner" style="width:120px; max-width:100%; height:auto;" />
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification">
+          <img src="./badges/cla.png" alt="Microsoft Azure Fundamentals (AZ-900)" style="width:120px; max-width:100%; height:auto;" />
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://www.credly.com/badges/47d30a2e-4695-4a34-ae8e-46739c3bcd27/public_url">
+          <img src="./badges/ceh.png" alt="Google Cloud Digital Leader" style="width:120px; max-width:100%; height:auto;" />
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://www.credly.com/badges/9bf9fc83-69c6-4d69-8230-49b0cf51a22b/public_url">
+          <img src="./badges/aws-prac.png" alt="CompTIA Cloud Essentials+" style="width:120px; max-width:100%; height:auto;" />
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=9F23EA9CDABD0403F2F461CCAE25400C9A6CA4C8B5529CF1E5AB80E75BB3C0FC">
+          <img src="./badges/aws-solution.png" alt="Oracle OCI 2025 Foundations Associate" style="width:120px; max-width:100%; height:auto;" />
+        </a>
+      </td>
+      <!-- IBM SkillsBuild - Cloud Computing Fundamentals -->
+      <td align="center">
+        <a href="https://www.credly.com/badges/1026c5d5-31f6-4588-aac8-8f3f851263cd/public_url">
+          <img src="./badges/cka.png" alt="IBM SkillsBuild: Cloud Computing Fundamentals" style="width:120px; max-width:100%; height:auto;" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <!-- Text Row -->
+      <td align="center" valign="top">
+        🗓️ June 2024 <br/>
+        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
+        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+      </td>
+	  <td align="center" valign="top">
+        🗓️ June 2024 <br/>
+        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
+        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+      </td>
+	  <td align="center" valign="top">
+        🗓️ June 2024 <br/>
+        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
+        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+      </td>
+	  <td align="center" valign="top">
+        🗓️ June 2024 <br/>
+        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
+        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+      </td>
+	  <td align="center" valign="top">
+        🗓️ June 2024 <br/>
+        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
+        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+      </td>
+	  <td align="center" valign="top">
+        🗓️ June 2024 <br/>
+        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
+        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+      </td>
+    </tr>
+  </table>
+</div>
+
+ 
+
+<details>
+  <summary><strong>🎯 Why Multi-Cloud Solutions Matter + 📈 Upcoming Certification Roadmap (Click to Expand)</strong></summary>
+
+<br>
+
+## 🎯 Why Multi-Cloud Solutions Matter
+
+In today’s rapidly evolving technology landscape, organizations require **cloud strategies that are flexible, scalable, and resilient**.  
+My certifications across **AWS**, **Azure**, **Google Cloud**, and **CompTIA** enable me to design and deliver solutions that are:
+
+✅ **Vendor-Agnostic** – Minimize vendor lock-in and maximize flexibility  
+✅ **Performance-Optimized** – Leverage best-in-class services across AWS, Azure, and GCP  
+✅ **Highly Resilient** – Improve business continuity and disaster recovery capabilities  
+✅ **AI/ML & Data-Centric** – Deploy, manage, and scale AI/ML workloads and data solutions effectively  
+✅ **Governance-Driven** – Implement governance, security, and compliance best practices using a vendor-neutral cloud strategy  
+
+> _“Mastering the Cloud… Across All Platforms.”_ ☁️🌎
+
+
+## 📈 Upcoming Certification Roadmap
+
+To further strengthen my cloud expertise and advance towards **architect-level and specialist roles**, I’m actively preparing for the following certifications:
+
+| **Certification Goal** | **Focus Area** |
+|:---|:---|
+| **AWS Solutions Architect – Associate** | Cloud architecture design, deployment strategies, and fault tolerance |
+| **Microsoft Azure Administrator – Associate** | Resource management, security, networking, and identity services in Azure |
+| **Google Associate Cloud Engineer** | GCP workload deployment, monitoring, and management |
+| **HashiCorp Terraform Associate / KCNA** | Infrastructure as Code (IaC), automation, and Kubernetes cluster management |
+| **Cloud Security & DevOps Specializations** | Automation, CI/CD pipelines, container orchestration, and security governance |
 
 ---
 
-## 🛠️ Technical Skills
+✅ **Objective:**  
+**To become a Multi-Cloud Architect and DevOps/AI Cloud Specialist**, delivering solutions that drive business value while ensuring scalability, reliability, and security.
 
-### ☁️ Cloud & Infrastructure
+</details>
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3"/>
-  <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" alt="AWS Lambda"/>
-  <img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" alt="Amazon CloudFront"/>
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-</p>
 
-### ⚙️ DevOps & CI/CD
+<br>
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
-  <img src="https://img.shields.io/badge/GitOps-326CE5?style=for-the-badge&logo=git&logoColor=white" alt="GitOps"/>
-</p>
 
-### 🐳 Containers & Orchestration
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
-  <img src="https://img.shields.io/badge/containerd-575757?style=for-the-badge&logo=containerd&logoColor=white" alt="containerd"/>
-</p>
-
-### 🐧 Operating Systems & Scripting
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML"/>
-</p>
-
-### 🔐 Security & Vulnerability Assessment
-
-<p>
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white" alt="Trivy"/>
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit"/>
-</p>
-
-### 📊 Monitoring & Observability
-
-<p>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
-</p>
-
-### 🗄️ Databases & Web Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache HTTP Server"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-Here are some projects that demonstrate my interests in cloud infrastructure, automation, containerization, and secure application delivery.
-
-### ☸️ Kubernetes Cluster Automation on AWS
-
-Infrastructure automation and Kubernetes cluster administration using AWS, Terraform, Linux, and Kubernetes.
-
-**Focus:** Infrastructure provisioning, cluster configuration, container orchestration, and troubleshooting.
-
-### 🔄 GitOps WordPress on Kubernetes
-
-A containerized WordPress deployment demonstrating Kubernetes workload management and GitOps-oriented application delivery.
-
-**Focus:** Kubernetes, deployments, services, configuration management, and Git-based workflows.
-
-### ☁️ Event-Driven File Upload Platform
-
-An event-driven cloud application using AWS services to process uploaded files.
-
-**Focus:** Amazon S3, AWS Lambda, API integration, event-driven processing, and cloud automation.
-
-### 📬 MailFlow — Serverless Email Processing
-
-A serverless email-processing project using AWS Lambda, Amazon S3, API Gateway, and Terraform.
-
-**Focus:** Serverless architecture, infrastructure automation, file processing, and cloud integrations.
-
-### 🖥️ DevPortal — Developer Portfolio & CMS
-
-A full-stack developer portfolio and content management platform built with modern web technologies and AWS infrastructure.
-
-**Focus:** React, TypeScript, Node.js, PostgreSQL, Prisma, Redis, Docker, and AWS.
-
-> **Explore my repositories:** [github.com/vijayvw](https://github.com/vijayvw?tab=repositories)
-
-<!-- Replace project headings with actual repository links before publishing. -->
-
----
-
-## 🎓 Certifications
-
-I have earned certifications that support my foundation in Linux administration and cybersecurity.
-
-<p align="center">
-  <img src="./badges/rhcsa.png" alt="RHCSA certification badge" width="120"/>
-  &nbsp;&nbsp;
-  <img src="./badges/cla.png" alt="CLA certification badge" width="120"/>
-  &nbsp;&nbsp;
-  <img src="./badges/ceh.png" alt="CEH certification badge" width="120"/>
-</p>
-
-<p align="center">
-  <strong>RHCSA</strong> · Red Hat Certified System Administrator
-  <br/>
-  <strong>CLA</strong> · Certified Linux Administrator (LX101)
-  <br/>
-  <strong>CEH</strong> · Certified Ethical Hacker
-</p>
-
-<!-- Add other credentials only after verifying their exact titles and credential URLs.
-     Suggested format:
-     - [Certification name](VERIFIED_CREDENTIAL_URL) — Issuing organization, issue date.
--->
-
----
-
-## 🌱 Currently Learning & Improving
-
-- AWS architecture, IAM, networking, and cloud infrastructure.
-- Kubernetes administration, networking, and workload security.
-- Terraform modules and repeatable infrastructure provisioning.
-- CI/CD automation and GitOps workflows.
-- Container image security and vulnerability scanning.
-- Cloud security fundamentals and DevSecOps practices.
-- Python and Bash scripting for infrastructure automation.
-
----
-
-## 💡 Engineering Principles
-
-- **Automation first:** Reduce repetitive work through scripts and Infrastructure as Code.
-- **Security by design:** Consider access controls, secrets, and vulnerabilities throughout the delivery lifecycle.
-- **Reproducibility:** Make infrastructure and deployments easier to recreate and maintain.
-- **Observability:** Use logs, metrics, and monitoring to understand system behavior.
-- **Continuous learning:** Improve through hands-on projects, experimentation, and documentation.
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./images/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./images/github-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="./images/github-snake.svg" width="100%" />
-  </picture>
-</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in connecting with engineers, developers, and teams working in DevOps, Cloud Engineering, Platform Engineering, and Cloud Security.
-
-<p align="center">
-  <a href="https://www.vijayvw.in">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vijay-vw-417623197/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:vijayvw23@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>Automate thoughtfully. Build reliably. Secure continuously.</i>
-</p>
