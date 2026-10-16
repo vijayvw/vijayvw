@@ -344,6 +344,50 @@ For me, infrastructure is more than servers and deployments — it's an engineer
 </div>
 
 
+<h3 align="center">🔐 Cybersecurity & Penetration Testing</h3>
+<div align="center">
+ <table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
+  <thead>
+    <tr>
+      <th colspan="6" align="center" style="color: white;">Security Testing & Assessment Tools</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+	  <td align="center" style="border: none;">
+        <img src="https://www.kali.org/tools/hydra/images/hydra-logo.svg" alt="hydra" width="50" height="50"/><br>hydra
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="https://img.icons8.com/?size=192&id=9b5wowKIlo9d&format=png" alt="Nmap" width="50" height="50"/><br>Nmap
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="https://cdn.simpleicons.org/wireshark" alt="Wireshark" width="50" height="50"/><br>Wireshark
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="https://cdn.simpleicons.org/burpsuite/FF6633" alt="Burpsuite" width="50" height="50"/><br>Burpsuite
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/jtr.png" alt="John The Ripper" width="50" height="50"/><br>John The Ripper
+      </td>
+	  </td>
+	  <td align="center" style="border: none;">
+        <img src="https://img.icons8.com/?size=192&id=PW0ChfedZvTh&format=png" alt="Metasploit" width="50" height="50"/><br>Metasploit
+      </td>
+	  </td>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/nessus.png" alt="Nessus" width="50" height="50"/><br>Nessus
+      </td>
+	  </td>
+	  <td align="center" style="border: none;">
+        <img src="https://cdn.simpleicons.org/burpsuite/FF6633" alt="Burpsuite" width="50" height="50"/><br>Burpsuite
+      </td>
+	  </td>
+	  <td align="center" style="border: none;">
+        <img src="https://cdn.simpleicons.org/burpsuite/FF6633" alt="Burpsuite" width="50" height="50"/><br>Burpsuite
+      </td>
+
+	  
+
 
 <h3 align="center"> AI Tools & Prompt Engineering</h3>
 <div align="center">
