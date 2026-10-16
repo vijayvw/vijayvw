@@ -48,6 +48,46 @@ For me, infrastructure is more than servers and deployments — it's an engineer
 
 <h1 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50px" height="50px"> Tech Stack</h1>
 
+
+<div align="center">
+<table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
+  <thead>
+    <tr>
+      <th colspan="8" align="center" style="color: white;">Operating System's</th>
+	</tr>
+  </thead>
+  <tbody>
+    <tr>
+	  <td align="center" style="border: none;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" alt="Windows" width="50" height="50"/><br>Windows
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="https://img.icons8.com/?size=192&id=63208&format=png" alt="Ubuntu" width="50" height="50"/><br>Ubuntu
+      </td>		
+	  <td align="center" style="border: none;">
+        <img src="https://img.icons8.com/?size=100&id=101665&format=png&color=000000" alt="Kali Linux" width="50" height="50"/><br>Kali Linux
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="https://img.icons8.com/?size=192&id=9AGJqJd3YEdk&format=png" alt="Parrot" width="50" height="50"/><br>Parrot
+      </td>		
+	  <td align="center" style="border: none;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opensuse/opensuse-original.svg" alt="opensuse" width="50" height="50"/><br>opensuse
+      </td>	
+	  <td align="center" style="border: none;">
+        <img src="https://icon.icepanel.io/Technology/svg/CentOS.svg" alt="CentOS" width="50" height="50"/><br>CentOS
+      </td>	
+	  <td align="center" style="border: none;">
+        <img src="https://cdn.simpleicons.org/fedora/51A2DA" alt="fedora" width="50" height="50"/><br>fedora
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+
+	  
+	  
+
 <h3 align="center">Web Development</h3>
 
 <div align="center">
@@ -157,6 +197,92 @@ For me, infrastructure is more than servers and deployments — it's an engineer
 
 <h3 align="center">Cloud Computing & DevOps</h3>
 
+
+<div align="center">
+<table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
+  <thead>
+    <tr>
+      <th colspan="4" align="center" style="color: white;">Version Control</th>
+	  </tr>
+  </thead>
+  <tbody>
+    <tr>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/Git.png" alt="Git" width="50" height="50"/><br>Git
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="Github" width="50" height="50"/><br>Github
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/GitLab.png" alt="GitLab" width="50" height="50"/><br>GitLab
+      </td>
+	 </tr>
+  </tbody>
+</table>
+</div> 
+
+<div align="center">
+<table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
+  <thead>
+    <tr>
+      <th colspan="4" align="center" style="color: white;">CI/CD & Automation</th>
+	  </tr>
+  </thead>
+  <tbody>
+    <tr>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/Jenkins.png" alt="Jenkins" width="50" height="50"/><br>Jenkins
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/GitHub Actions.png" alt="GitHub Actions" width="50" height="50"/><br>GitHub Actions
+      </td>
+	 </tr>
+  </tbody>
+</table>
+</div> 
+
+<div align="center">
+<table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
+  <thead>
+    <tr>
+      <th colspan="4" align="center" style="color: white;">GitOps & Deployment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/Argo CD.png" alt="Argo CD" width="50" height="50"/><br>Argo CD
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="https://helm.sh/img/helm.svg" alt="Helm" width="50" height="50"/><br>Helm
+      </td>
+	 </tr>
+  </tbody>
+</table>
+</div> 
+
+<div align="center">
+<table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
+  <thead>
+    <tr>
+      <th colspan="4" align="center" style="color: white;">Monitoring & Observability</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/Prometheus.png" alt="Prometheus" width="50" height="50"/><br>Prometheus
+      </td>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/Grafana.png" alt="Grafana" width="50" height="50"/><br>Grafana
+      </td>
+	 </tr>
+  </tbody>
+</table>
+</div>
+	  
+	  
+
 <div align="center">
 <table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
   <thead>
@@ -172,12 +298,9 @@ For me, infrastructure is more than servers and deployments — it's an engineer
       <td align="center" style="border: none;">
         <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="50" height="50"/><br>Kubernetes
       </td>
-      <td align="center" style="border: none;">
-        <img src="https://helm.sh/img/helm.svg" alt="Helm" width="50" height="50"/><br>Helm
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://skaffold.dev/images/skaffold-logo-white.png" alt="Skaffold" width="50" height="50"/><br>Skaffold
-      </td>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/Podman.png" alt="Kubernetes" width="50" height="50"/><br>Podman
+      </td>      
     </tr>
   </tbody>
 </table>
@@ -193,16 +316,7 @@ For me, infrastructure is more than servers and deployments — it's an engineer
     <tbody>
       <tr>
         <td align="center" style="border: none; padding: 12px;">
-          <img src="https://skillicons.dev/icons?i=azure" alt="Azure" width="50" height="50"/><br>Azure
-        </td>
-        <td align="center" style="border: none; padding: 12px;">
-          <img src="https://skillicons.dev/icons?i=gcp" alt="GCP" width="50" height="50"/><br>GCP
-        </td>
-        <td align="center" style="border: none; padding: 12px;">
           <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="50" height="50"/><br>AWS
-        </td>
-        <td align="center" style="border: none; padding: 12px;">
-          <img src="https://skillicons.dev/icons?i=oracle" alt="Oracle Cloud" width="50" height="50"/><br>Oracle Cloud
         </td>
       </tr>
     </tbody>
@@ -229,59 +343,6 @@ For me, infrastructure is more than servers and deployments — it's an engineer
 </table>
 </div>
 
-<h3 align="center">AI/ML & Data Science</h3>
-<div align="center">
-  <table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
-  <thead>
-    <tr>
-      <th colspan="5" align="center" style="color: white;">Languages & Libraries</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" style="border: none;">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="50" height="50"/><br>Python
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://cdn.worldvectorlogo.com/logos/numpy-1.svg" alt="NumPy" width="50" height="50"/><br>NumPy
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://github.com/valohai/ml-logos/blob/master/pandas.svg" alt="Pandas" width="80" height="50"/><br>Pandas
-      </td>
-      <td align="center" style="border: none;">
-<!--         <img src="https://cdn.worldvectorlogo.com/logos/tensorflow-2.svg" alt="TensorFlow" width="50" height="50"/> -->
-        <img src="https://github.com/KenanGain/KenanGain/blob/main/icons/Tensorflow.gif" alt="TensorFlow" width="80" height="70" /><br>TensorFlow
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" width="50" height="50"/><br>PyTorch
-      </td>
-    </tr>
-  </tbody>
- </table>
-</div>
-
-<div align="center">
-<table style="background-color: black; color: white; border: none; border-radius: 15px; overflow: hidden;">
-  <thead>
-    <tr>
-      <th colspan="3" align="center" style="color: white;">Frameworks & Tools</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" style="border: none;">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/LangChain_logo.png" alt="LangChain" width="80" height="50"/><br>LangChain
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://ollama.ai/public/ollama.png" alt="Ollama" width="50" height="60"/><br>Ollama
-      </td>
-  <td align="center" style="border: none;">
-        <img src="https://github.com/run-llama/logos/blob/main/LlamaLogo%20Square.png" alt="LlamaIndex" width="50" height="50"/><br>LlamaIndex
-      </td>
-    </tr>
-  </tbody>
-</table>
-</div>
 
 
 <h3 align="center"> AI Tools & Prompt Engineering</h3>
@@ -303,15 +364,6 @@ For me, infrastructure is more than servers and deployments — it's an engineer
       <td align="center" style="border: none;">
 <!--         <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" width="50" height="50" alt="Google Gemini"/> -->
         <img src="https://github.com/KenanGain/KenanGain/blob/main/icons/Gemini.gif" alt="Gemini" width="80" height="80" /><br>Google Gemini
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="50" height="50" alt="Hugging Face"/><br>Hugging Face
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Meta-Logo.png" width="80" height="50" alt="Meta Llama"/><br>Meta Llama
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://asset.brandfetch.io/idfDTLvPCK/idbbhgStc3.svg" width="80" height="50" alt="Cohere"/><br>Cohere
       </td>
     </tr>
   </tbody>
