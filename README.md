@@ -294,12 +294,15 @@ For me, infrastructure is more than servers and deployments — it's an engineer
       <td align="center" style="border: none;">
         <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="50" height="50"/><br>Docker
       </td>
+	  <td align="center" style="border: none;">
+        <img src="./tech-icons/Podman.png" alt="Kubernetes" width="50" height="50"/><br>Podman
+      </td>	
       <td align="center" style="border: none;">
         <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="50" height="50"/><br>Kubernetes
       </td>
 	  <td align="center" style="border: none;">
-        <img src="./tech-icons/Podman.png" alt="Kubernetes" width="50" height="50"/><br>Podman
-      </td>      
+        <img src="./tech-icons/os.png" alt="OpenShift" width="50" height="50"/><br>OpenShift
+      </td>
     </tr>
   </tbody>
 </table>
