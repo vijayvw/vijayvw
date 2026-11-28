@@ -478,32 +478,32 @@ For me, infrastructure is more than servers and deployments — it's an engineer
       <td align="center" valign="top">
         🗓️ June 2024 <br/>
         🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
-        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+        <em>Linux system administration, configuration, and troubleshooting.</em>
+      </td>
+	  <td align="center" valign="top">
+        🗓️ Sep 2025 <br/>
+        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
+        <em>Linux commands, user management, and basic system administration.</em>
       </td>
 	  <td align="center" valign="top">
         🗓️ June 2024 <br/>
         🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
-        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+        <em>Ethical hacking, vulnerability assessment, and penetration testing.</em>
       </td>
 	  <td align="center" valign="top">
         🗓️ June 2024 <br/>
         🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
-        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+        <em>Fundamentals of AWS Cloud, services, security, and billing.</em>
       </td>
 	  <td align="center" valign="top">
         🗓️ June 2024 <br/>
         🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
-        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+        <em>Designing secure, scalable, and reliable AWS architectures.</em>
       </td>
 	  <td align="center" valign="top">
         🗓️ June 2024 <br/>
         🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
-        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
-      </td>
-	  <td align="center" valign="top">
-        🗓️ June 2024 <br/>
-        🔗 <a href="https://www.credly.com/badges/650403b7-d0f0-476b-ac33-5baec42a0f9d/public_url">Credential</a><br/>
-        <em>Validates AWS Cloud concepts, billing, and infrastructure.</em>
+        <em>Kubernetes cluster administration, deployment, networking, and troubleshooting.</em>
       </td>
     </tr>
   </table>
